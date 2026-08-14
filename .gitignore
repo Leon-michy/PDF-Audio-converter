@@ -1,0 +1,20 @@
+# Python environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated user files
+audio/
+uploads/
+
+# Keep ML models
+# models/*.pkl
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/
